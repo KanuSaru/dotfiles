@@ -44,6 +44,11 @@ Open `nvim` once and it installs its plugins, language servers and parsers.
 
 `files.txt` lists everything that's tracked — add a path there to track more.
 
+## Secrets
+
+API keys and tokens go in `~/.secrets` (loaded by `.bashrc`, **never tracked**).
+`check-secrets.sh` runs at the end of `sync.sh` and as a pre-commit hook, and blocks anything that looks like a key.
+
 ## Neovim keys (leader = Space)
 
 | keys | does |
