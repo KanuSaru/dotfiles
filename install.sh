@@ -14,6 +14,7 @@ grep -vE '^\s*(#|$)' files.txt | while read -r p; do
     echo "installed ~/$p"
 done
 fc-cache -f "$HOME/.local/share/fonts" >/dev/null 2>&1 || true
+git config core.hooksPath .githooks   # block commits that contain secrets
 
 # --- KDE settings: point Konsole, the desktop and KWin at the Kanu themes ---
 set_ini() {  # set_ini FILE GROUP KEY VALUE

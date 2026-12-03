@@ -12,3 +12,6 @@ grep -vE '^\s*(#|$)' files.txt | while read -r p; do
     fi
     echo "synced  ~/$p"
 done
+
+# Stop here if anything looks like a secret
+./check-secrets.sh

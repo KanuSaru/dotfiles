@@ -11,3 +11,6 @@ alias vi='nvim'
 export PATH="/home/deck/.local/bin:$PATH"
 export PATH="$HOME/.local/bin:$PATH"
 export PATH="$HOME/.bun/bin:$HOME/.local/bin:$PATH"
+
+# Secrets live outside the dotfiles repo
+[ -f ~/.secrets ] && source ~/.secrets
