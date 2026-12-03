@@ -1,0 +1,15 @@
+# Paths relative to $HOME that make up the Kanu setup.
+# A trailing / means a whole directory.
+.bashrc
+.config/nvim/
+.config/starship.toml
+.config/fastfetch/
+.config/gtk-3.0/colors.css
+.config/gtk-3.0/gtk.css
+.config/gtk-4.0/colors.css
+.config/gtk-4.0/gtk.css
+.local/share/konsole/Kanu.profile
+.local/share/konsole/Kanu.colorscheme
+.local/share/color-schemes/Kanu.colors
+.local/share/aurorae/themes/Kanu-Round/
+.local/share/fonts/VT323-Regular.ttf

@@ -1,0 +1,36 @@
+# Kanu palette: bone ink (#e7e2d6), ash (#918c81), one blue accent (#7390ff)
+# $all keeps every default module (language versions, package, container, etc.)
+add_newline = true
+format = "$all"
+right_format = "$time"
+
+[directory]
+style = "bold #e7e2d6"
+truncation_length = 3
+truncation_symbol = "…/"
+
+[git_branch]
+format = "[on](#918c81) [$symbol$branch]($style) "
+style = "#7390ff"
+
+[git_status]
+format = "[$all_status$ahead_behind]($style) "
+style = "#918c81"
+
+[cmd_duration]
+format = "[· $duration]($style) "
+style = "#918c81"
+
+[character]
+success_symbol = "[›](bold #7390ff)"
+error_symbol = "[›](bold #d9776b)"
+
+[time]
+disabled = false
+format = "[local time $time]($style)"
+time_format = "%H:%M"
+style = "#918c81"
+
+[container]
+format = "[$symbol \\[$name\\]]($style) "
+style = "bold #7390ff"

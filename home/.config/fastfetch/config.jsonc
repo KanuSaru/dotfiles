@@ -1,0 +1,35 @@
+// Kanu palette — bone #e7e2d6, ash #918c81, blue #7390ff
+{
+  "$schema": "https://github.com/fastfetch-cli/fastfetch/raw/dev/doc/json_schema.json",
+  "logo": {
+    "type": "file",
+    "source": "~/.config/fastfetch/moon.txt",
+    "color": { "1": "38;2;231;226;214", "2": "38;2;145;140;129" },
+    "padding": { "top": 1, "left": 2, "right": 4 }
+  },
+  "display": {
+    "separator": "  ",
+    "color": { "keys": "38;2;145;140;129", "title": "38;2;115;144;255", "output": "38;2;231;226;214" }
+  },
+  "modules": [
+    "title",
+    { "type": "custom", "format": "\u001b[38;2;43;42;38m────────────────────────────" },
+    { "type": "os",       "key": "os        " },
+    { "type": "host",     "key": "host      " },
+    { "type": "display",  "key": "display   ", "format": "{width}x{height} @ {refresh-rate} Hz" },
+    { "type": "kernel",   "key": "kernel    " },
+    { "type": "uptime",   "key": "uptime    " },
+    { "type": "packages", "key": "packages  " },
+    { "type": "shell",    "key": "shell     " },
+    { "type": "terminal", "key": "terminal  " },
+    { "type": "terminalfont", "key": "font      " },
+    { "type": "wmtheme",  "key": "frame     " },
+    { "type": "cpu",      "key": "cpu       " },
+    { "type": "memory",   "key": "memory    " },
+    { "type": "disk",     "key": "disk      ", "folders": "/home/deck" },
+    { "type": "battery",  "key": "battery   " },
+    { "type": "datetime", "key": "local time", "format": "{14}:{17}" },
+    "break",
+    { "type": "colors", "symbol": "circle", "paddingLeft": 0 }
+  ]
+}
